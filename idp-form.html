@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shaxsiy rivojlanish rejasi (IDP)</title>
+    <style>
+      :root {
+        --blue: #0d4f7d;
+        --blue-dark: #093f64;
+        --bg: #ececee;
+        --surface: #efeff1;
+        --line: #d8d8db;
+        --text: #1d1d1f;
+        --muted: #6b6e74;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        background: #f6f7f9;
+        color: var(--text);
+        font-family: Arial, Helvetica, sans-serif;
+        display: flex;
+        justify-content: center;
+        padding: 0;
+      }
+
+      .idp-card {
+        width: min(100%, 680px);
+        background: var(--bg);
+        border: 1px solid #d2d2d5;
+      }
+
+      .header {
+        background: var(--blue);
+        color: #fff;
+        text-align: center;
+        padding: 20px 16px 22px;
+      }
+
+      .header h1 {
+        margin: 0;
+        font-size: clamp(16px, 2.6vw, 20px);
+        text-transform: uppercase;
+        letter-spacing: 0.3px;
+        font-weight: 700;
+      }
+
+      .org-title {
+        text-align: center;
+        text-transform: uppercase;
+        font-weight: 700;
+        font-size: clamp(12px, 2vw, 14px);
+        padding: 22px 20px 12px;
+      }
+
+      section {
+        padding: 0 18px 14px;
+      }
+
+      section h2 {
+        margin: 0 0 10px;
+        font-size: 13px;
+        font-weight: 700;
+      }
+
+      .box {
+        background: var(--surface);
+        border: 1px solid #e0e0e4;
+        border-radius: 14px;
+        padding: 8px 10px;
+      }
+
+      .line,
+      .line-inline {
+        height: 26px;
+        border-bottom: 1px solid var(--line);
+        display: flex;
+        align-items: center;
+        font-size: 11px;
+        color: var(--muted);
+      }
+
+      .line:last-child {
+        border-bottom: 0;
+      }
+
+      .line-inline {
+        justify-content: space-between;
+        gap: 8px;
+      }
+
+      .line-inline .value {
+        color: var(--blue);
+        font-weight: 700;
+        margin-right: auto;
+        margin-left: 16px;
+      }
+
+      .top-block {
+        margin-bottom: 12px;
+      }
+
+      .rows {
+        display: grid;
+        gap: 4px;
+      }
+
+      .top-row {
+        display: grid;
+        grid-template-columns: 24px 1fr;
+        gap: 8px;
+        align-items: center;
+      }
+
+      .badge {
+        width: 24px;
+        height: 24px;
+        border-radius: 50%;
+        background: var(--blue);
+        color: #fff;
+        font-size: 12px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: 700;
+      }
+
+      .entry {
+        height: 32px;
+        border-bottom: 1px solid var(--line);
+      }
+
+      .entry:last-child {
+        border-bottom: none;
+      }
+
+      .divider {
+        height: 4px;
+        background: #d7d7da;
+        margin: 6px 0 12px;
+      }
+
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 10.5px;
+        overflow: hidden;
+        border-radius: 10px;
+      }
+
+      .table-wrap {
+        background: var(--surface);
+        border: 1px solid #e0e0e4;
+        border-radius: 12px;
+        padding: 6px;
+      }
+
+      th,
+      td {
+        border: 1px solid var(--line);
+        padding: 6px 5px;
+        text-align: left;
+        height: 28px;
+      }
+
+      th {
+        background: #f4f4f6;
+        font-size: 10px;
+      }
+
+      th:first-child,
+      td:first-child {
+        text-align: center;
+        width: 34px;
+      }
+
+      .inputs .line-inline span:last-child {
+        color: var(--blue);
+        font-weight: 700;
+      }
+
+      .signature .line-inline {
+        justify-content: flex-start;
+      }
+
+      .signature .sig-line {
+        margin-left: auto;
+        color: var(--muted);
+      }
+
+      .footnote {
+        text-align: center;
+        color: #898c92;
+        font-size: 9px;
+        padding: 10px 20px 18px;
+      }
+
+      @media (max-width: 520px) {
+        .idp-card {
+          border-left: 0;
+          border-right: 0;
+        }
+
+        section {
+          padding-left: 12px;
+          padding-right: 12px;
+        }
+
+        .org-title {
+          padding-top: 16px;
+        }
+
+        th,
+        td {
+          font-size: 9.5px;
+          padding: 4px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="idp-card">
+      <header class="header">
+        <h1>Shaxsiy rivojlanish rejasi (IDP)</h1>
+      </header>
+
+      <div class="org-title">Oʻzbekiston Respublikasi Turizm Qoʻmitasi</div>
+
+      <section>
+        <h2>Shaxsiy maʼlumotlar</h2>
+        <div class="box">
+          <div class="line">F.I.Sh.:</div>
+          <div class="line">Lavozimi:</div>
+          <div class="line">Tugʻilgan sana:</div>
+          <div class="line-inline"><span>Ishga kirgan:</span><span class="value">2024–2027 (12 oy)</span></div>
+          <div class="line-inline"><span>Tuzilgan sanasi:</span><span class="value">10.02.2026</span></div>
+        </div>
+      </section>
+
+      <section class="top-block">
+        <h2>Asosiy kuchli jihatlari (TOP-3):</h2>
+        <div class="box rows">
+          <div class="top-row"><span class="badge">1</span><div class="entry"></div></div>
+          <div class="top-row"><span class="badge">1</span><div class="entry"></div></div>
+          <div class="top-row"><span class="badge">1</span><div class="entry"></div></div>
+        </div>
+      </section>
+
+      <section class="top-block">
+        <h2>Rivojlantirilishi zarur boʻlgan jihatlari (TOP-3):</h2>
+        <div class="box rows">
+          <div class="top-row"><span class="badge">1</span><div class="entry"></div></div>
+          <div class="top-row"><span class="badge">1</span><div class="entry"></div></div>
+          <div class="top-row"><span class="badge">1</span><div class="entry"></div></div>
+        </div>
+      </section>
+
+      <div class="divider"></div>
+
+      <section>
+        <h2>Amalga oshirish rejasi</h2>
+        <div class="table-wrap">
+          <table aria-label="Amalga oshirish rejasi jadvali">
+            <thead>
+              <tr>
+                <th>№</th>
+                <th>Kompetensiya</th>
+                <th>Maqsad</th>
+                <th>Chora tadbirlar nomi</th>
+                <th>Muddat</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>1</td><td></td><td></td><td></td><td></td></tr>
+              <tr><td>2</td><td></td><td></td><td></td><td></td></tr>
+              <tr><td>3</td><td></td><td></td><td></td><td></td></tr>
+              <tr><td>4</td><td></td><td></td><td></td><td></td></tr>
+              <tr><td>5</td><td></td><td></td><td></td><td></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section>
+        <h2>Nazorat va baholash</h2>
+        <div class="box inputs">
+          <div class="line-inline"><span>Oraliq tekshiruvlar:</span><span>Har oy 30 da daqiqa (Rahbar + xodim)</span></div>
+          <div class="line-inline"><span>6 oydan keyin nazorat:</span><span>_____ (sana)</span></div>
+          <div class="line-inline"><span>6 oylik yakuni:</span><span>_____ (sana)</span></div>
+          <div class="line-inline"><span>12 oylik yakuniy xulosa:</span><span>_____ (sana)</span></div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Tasdiqlash</h2>
+        <div class="box signature">
+          <div class="line-inline"><span>Xodim:</span><span class="sig-line">Sana: _____________</span></div>
+          <div class="line-inline"><span>Rahbar:</span><span class="sig-line">Sana: _____________</span></div>
+          <div class="line-inline"><span>HR:</span><span class="sig-line">Sana: _____________</span></div>
+        </div>
+      </section>
+
+      <div class="footnote">Ushbu IDP xodimni rivojlantirishga yoʻnaltirilgan amaliy hujjat sifatida ishlab chiqilgan.</div>
+    </main>
+  </body>
+</html>
